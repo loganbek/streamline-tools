@@ -44,5 +44,8 @@
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15"
+  },
+  "overrides": {
+    "zod": "4.6.6"
   }
 }
